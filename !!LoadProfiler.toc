@@ -2,9 +2,9 @@
 ## Title: Load Profiler
 ## Notes: Shows which addons make your loading screen slow and which ones make the game stutter while you play. Type /lp to view.
 ## Author: Archdude
-## Version: 1.4.4
+## Version: 1.4.5
 ## SavedVariables: LoadProfilerDB, LoadProfilerWhatsNew
-## IconTexture: Interface\Icons\INV_Misc_PocketWatch_01
+## IconTexture: Interface\AddOns\!!LoadProfiler\Media\logo
 ## AddonCompartmentFunc: LoadProfiler_OnAddonCompartmentClick
 ## AddonCompartmentFuncOnEnter: LoadProfiler_OnAddonCompartmentEnter
 ## AddonCompartmentFuncOnLeave: LoadProfiler_OnAddonCompartmentLeave

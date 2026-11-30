@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.5
+- The minimap button and addon icon now use the Load Profiler logo.
+
 ## 1.4.4
 - Fixed: addons loaded inside another addon's startup are now timed accurately without counting the inner addon's time against the outer one.
 - Fixed: addons loaded on demand after login are no longer double-counted in the login totals, and the window's tabs display cleanly across Classic versions.

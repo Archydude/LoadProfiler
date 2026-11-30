@@ -11,7 +11,7 @@ local format = string.format
 local Format, Model, Window = ns.Format, ns.Model, ns.Window
 
 local NAME = "LoadProfiler" -- the button's name with LibDBIcon
-local ICON = "Interface\\Icons\\INV_Misc_PocketWatch_01"
+local ICON = "Interface\\AddOns\\!!LoadProfiler\\Media\\logo"
 local TOOLTIP_COUNT = 3     -- slowest addons named in the tooltip
 local START_POSITION = 160  -- degrees around the minimap, away from where most buttons start
 

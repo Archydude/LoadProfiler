@@ -29,7 +29,7 @@ See which addons slow your loading screen and which ones make the game stutter w
 ```markdown
 ## Why is my game slow?
 
-Load Profiler shows which addons make your loading screen slow and which ones make the game stutter while you play, each as a ranked list, slowest first.
+Load Profiler ranks which addons slow your loading screen and which cause stutters while you play, slowest first.
 
 ### Loading screen
 - **Load time and memory for every addon**, slowest first.
@@ -62,7 +62,7 @@ Works on **Retail**, **Mists of Pandaria Classic**, **TBC Anniversary**, **WoW F
 
 This addon was made with AI.
 
-**Feedback and bug reports are welcome** in the comments.
+**Feedback, suggestions, and bug reports are welcome** in the comments or by sending me a message on Discord.
 ```
 ---
 
@@ -70,11 +70,11 @@ This addon was made with AI.
 
 ## B. Upload File form
 
-**File:** `dist\LoadProfiler-1.4.4.zip`
+**File:** `dist\LoadProfiler-1.4.5.zip`
 
 **Display name**
 ```
-Load Profiler 1.4.4
+Load Profiler 1.4.5
 ```
 
 **Release type:** `Release`
@@ -88,6 +88,9 @@ Load Profiler 1.4.4
 
 **Changelog** (paste only the newest part)
 ```markdown
+1.4.5
+- The minimap button and addon icon now use the Load Profiler logo.
+
 1.4.4
 - Fixed: addons loaded inside another addon's startup are now timed accurately without counting the inner addon's time against the outer one.
 - Fixed: addons loaded on demand after login are no longer double-counted in the login totals, and the window's tabs display cleanly across Classic versions.
