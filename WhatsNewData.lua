@@ -2,10 +2,13 @@
 ArchdudeWhatsNew:Register("!!LoadProfiler", {
 	title = "Load Profiler",
 	icon = "Interface\\AddOns\\!!LoadProfiler\\Media\\logo",
-	version = "1.4.5",
+	version = "1.4.6",
 	seen = "LoadProfilerWhatsNew",
 	saved = { "LoadProfilerDB" },
 	changes = {
+		{ "1.4.6",
+			"Updated for Retail patch 12.1.7.",
+		},
 		{ "1.4.5",
 			"The minimap button and addon icon now use the Load Profiler logo.",
 		},
@@ -45,9 +48,6 @@ ArchdudeWhatsNew:Register("!!LoadProfiler", {
 			"Search box: type part of a name to show only the addons that match.",
 			"Fixed: the setup an addon does right after it loads was counted on the next addon to load, so a small addon could show a big time that wasn't its own. It now counts on the addon that did it.",
 			"Behind-the-scenes cleanup.",
-		},
-		{ "1.0.1",
-			"Author name is now Archdude (in the addon list and the license). No changes to the addon itself.",
 		},
 	},
 })

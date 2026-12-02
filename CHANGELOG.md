@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.4.6
+- Updated for Retail patch 12.1.7.
+
 ## 1.4.5
 - The minimap button and addon icon now use the Load Profiler logo.
 

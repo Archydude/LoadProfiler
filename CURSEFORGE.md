@@ -70,17 +70,17 @@ This addon was made with AI.
 
 ## B. Upload File form
 
-**File:** `dist\LoadProfiler-1.4.5.zip`
+**File:** `dist\LoadProfiler-1.4.6.zip`
 
 **Display name**
 ```
-Load Profiler 1.4.5
+Load Profiler 1.4.6
 ```
 
 **Release type:** `Release`
 
 **Game versions:** tick all of these
-- Retail: `12.1.0` and `12.1.5`
+- Retail: `12.1.0`, `12.1.5` and `12.1.7`
 - Mists of Pandaria Classic: `5.5.4`
 - TBC Anniversary: `2.5.5` and `2.5.6`
 - WoW Forever: `1.60.1` (if CurseForge lists it yet)
@@ -88,6 +88,9 @@ Load Profiler 1.4.5
 
 **Changelog** (paste only the newest part)
 ```markdown
+1.4.6
+- Updated for Retail patch 12.1.7.
+
 1.4.5
 - The minimap button and addon icon now use the Load Profiler logo.
 

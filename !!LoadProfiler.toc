@@ -1,8 +1,8 @@
-## Interface: 120100, 120105, 50504, 20505, 20506, 16001, 11509
+## Interface: 120100, 120105, 120107, 50504, 20505, 20506, 16001, 11509
 ## Title: Load Profiler
 ## Notes: Shows which addons make your loading screen slow and which ones make the game stutter while you play. Type /lp to view.
 ## Author: Archdude
-## Version: 1.4.5
+## Version: 1.4.6
 ## SavedVariables: LoadProfilerDB, LoadProfilerWhatsNew
 ## IconTexture: Interface\AddOns\!!LoadProfiler\Media\logo
 ## AddonCompartmentFunc: LoadProfiler_OnAddonCompartmentClick
