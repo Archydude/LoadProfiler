@@ -353,6 +353,7 @@ local function makeCheck(parent, label, x, key)
 	cb:SetChecked(ns.opts[key])
 	cb:SetScript("OnClick", function(self)
 		ns.opts[key] = self:GetChecked() and true or false
+		if key == "blizz" then Play.SyncBlizz() end
 		Window.Refresh()
 	end)
 	return cb
